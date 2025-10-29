@@ -647,6 +647,7 @@ export default function Admin() {
           } catch {
             allData[key] = value;
           }
+        }
       });
 
       optionalKeys.forEach(key => {
